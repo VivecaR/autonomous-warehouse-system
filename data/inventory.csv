@@ -1,0 +1,8 @@
+item_id,name,category,location,quantity,weight_kg,status
+001,Wireless Headphones,Electronics,Shelf-A3,45,0.3,available
+002,Running Shoes Size 10,Footwear,Shelf-B7,12,0.8,available
+003,Python Programming Book,Books,Shelf-C1,8,0.5,available
+004,Yoga Mat 6mm,Sports,Shelf-D4,30,1.2,available
+005,Coffee Maker 1500W,Appliances,Shelf-E2,5,2.5,low_stock
+005,Coffee Maker 1500W,Appliances,Shelf-E2,5,2.5,low_stock
+
